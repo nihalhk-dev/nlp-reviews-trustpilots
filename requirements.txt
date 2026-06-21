@@ -1,0 +1,25 @@
+# Core data handling
+pandas
+numpy
+
+# Plotting
+matplotlib
+seaborn
+wordcloud
+
+# Topic modeling (TF-IDF + NMF)
+scikit-learn
+
+# Sentiment model (Transformer, CPU-only build)
+# --index-url below forces the CPU-only wheel so pip doesn't try to pull CUDA deps
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+transformers
+
+# Progress bars (used by transformers pipeline + pandas .progress_apply)
+tqdm
+
+# Jupyter / notebook execution
+notebook
+ipykernel
+re
